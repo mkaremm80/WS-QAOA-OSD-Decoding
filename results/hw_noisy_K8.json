@@ -1,0 +1,26 @@
+{
+ "K": 8,
+ "n": 200,
+ "S": 32,
+ "backend": "fake_torino",
+ "counts": {
+  "OSD1": 48,
+  "EXH": 45,
+  "PRI": 51,
+  "WS1_ideal": 46,
+  "WS1_dev": 50,
+  "WS2_ideal": 46,
+  "WS2_dev": 58,
+  "STD1_ideal": 67,
+  "STD1_dev": 68
+ },
+ "p_ground_mean": {
+  "WS1_dev": 0.06982666015625,
+  "WS1_ideal": 0.28104912098965157,
+  "WS2_dev": 0.0313330078125,
+  "WS2_ideal": 0.29166912968291914,
+  "STD1_dev": 0.00812744140625,
+  "STD1_ideal": 0.0162953987232221
+ },
+ "note": "frames 1-100 and 101-200 of the same BP-failure list, run in two processes"
+}

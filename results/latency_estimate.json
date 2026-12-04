@@ -1,0 +1,2 @@
+{"note": "Scheduled (ASAP) duration of the transpiled WS-QAOA circuit on the FakeTorino model, mean over 5 BP failures (CCSDS, 3 dB), including measurement; reset and repetition delay not included.",
+ "K8_p1_us": 37.8, "K8_p2_us": 71.0, "K12_p1_us": 88.7}

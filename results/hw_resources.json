@@ -1,0 +1,114 @@
+{
+ "fake_torino_K6_p1": {
+  "twoq_routed": 156.95,
+  "depth_routed": 422.6,
+  "cx_alltoall": 81.7,
+  "depth_alltoall": 151.25,
+  "terms": 39.05
+ },
+ "fake_torino_K6_p2": {
+  "twoq_routed": 313.55,
+  "depth_routed": 854.9,
+  "cx_alltoall": 163.4,
+  "depth_alltoall": 287.4,
+  "terms": 39.05
+ },
+ "fake_torino_K8_p1": {
+  "twoq_routed": 381.35,
+  "depth_routed": 933.3,
+  "cx_alltoall": 175.2,
+  "depth_alltoall": 259.1,
+  "terms": 55.45
+ },
+ "fake_torino_K8_p2": {
+  "twoq_routed": 779.55,
+  "depth_routed": 1847.8,
+  "cx_alltoall": 350.4,
+  "depth_alltoall": 500.9,
+  "terms": 55.45
+ },
+ "fake_torino_K10_p1": {
+  "twoq_routed": 659.85,
+  "depth_routed": 1516.6,
+  "cx_alltoall": 281.8,
+  "depth_alltoall": 361.5,
+  "terms": 63.55
+ },
+ "fake_torino_K10_p2": {
+  "twoq_routed": 1357.35,
+  "depth_routed": 3051.75,
+  "cx_alltoall": 563.8,
+  "depth_alltoall": 707.45,
+  "terms": 63.55
+ },
+ "fake_torino_K12_p1": {
+  "twoq_routed": 1001.1,
+  "depth_routed": 2136.0,
+  "cx_alltoall": 388.3,
+  "depth_alltoall": 466.45,
+  "terms": 67.8
+ },
+ "fake_torino_K12_p2": {
+  "twoq_routed": 2042.7,
+  "depth_routed": 4299.45,
+  "cx_alltoall": 776.0,
+  "depth_alltoall": 909.15,
+  "terms": 67.8
+ },
+ "fake_fez_K6_p1": {
+  "twoq_routed": 155.9,
+  "depth_routed": 427.4,
+  "cx_alltoall": 81.7,
+  "depth_alltoall": 151.25,
+  "terms": 39.05
+ },
+ "fake_fez_K6_p2": {
+  "twoq_routed": 314.55,
+  "depth_routed": 859.5,
+  "cx_alltoall": 163.4,
+  "depth_alltoall": 287.4,
+  "terms": 39.05
+ },
+ "fake_fez_K8_p1": {
+  "twoq_routed": 375.4,
+  "depth_routed": 937.45,
+  "cx_alltoall": 175.2,
+  "depth_alltoall": 259.1,
+  "terms": 55.45
+ },
+ "fake_fez_K8_p2": {
+  "twoq_routed": 769.75,
+  "depth_routed": 1849.45,
+  "cx_alltoall": 350.4,
+  "depth_alltoall": 500.9,
+  "terms": 55.45
+ },
+ "fake_fez_K10_p1": {
+  "twoq_routed": 669.25,
+  "depth_routed": 1516.55,
+  "cx_alltoall": 281.8,
+  "depth_alltoall": 361.5,
+  "terms": 63.55
+ },
+ "fake_fez_K10_p2": {
+  "twoq_routed": 1362.8,
+  "depth_routed": 3052.45,
+  "cx_alltoall": 563.8,
+  "depth_alltoall": 707.45,
+  "terms": 63.55
+ },
+ "fake_fez_K12_p1": {
+  "twoq_routed": 1003.4,
+  "depth_routed": 2162.15,
+  "cx_alltoall": 388.3,
+  "depth_alltoall": 466.45,
+  "terms": 67.8
+ },
+ "fake_fez_K12_p2": {
+  "twoq_routed": 2054.9,
+  "depth_routed": 4259.0,
+  "cx_alltoall": 776.0,
+  "depth_alltoall": 909.15,
+  "terms": 67.8
+ }
+}

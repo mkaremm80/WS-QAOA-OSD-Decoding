@@ -1,0 +1,25 @@
+{
+ "K": 8,
+ "n": 100,
+ "S": 32,
+ "backend": "fake_torino",
+ "counts": {
+  "OSD1": 28,
+  "EXH": 27,
+  "PRI": 30,
+  "WS1_ideal": 28,
+  "WS1_dev": 28,
+  "WS2_ideal": 27,
+  "WS2_dev": 31,
+  "STD1_ideal": 37,
+  "STD1_dev": 38
+ },
+ "p_ground_mean": {
+  "WS1_dev": 0.0438427734375,
+  "WS1_ideal": 0.17670298478816795,
+  "WS2_dev": 0.019912109375,
+  "WS2_ideal": 0.18499178394050872,
+  "STD1_dev": 0.0052392578125,
+  "STD1_ideal": 0.010701850276418838
+ }
+}

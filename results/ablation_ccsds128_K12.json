@@ -1,0 +1,19 @@
+{
+ "EbN0": 3.0,
+ "K": 12,
+ "counts": {
+  "n": 2000,
+  "final_OSD0": 1044,
+  "final_OSD1": 693,
+  "final_EXH": 604,
+  "final_SYN8": 1986,
+  "avg_OSD0": 714,
+  "avg_OSD1": 396,
+  "avg_EXH": 354,
+  "avg_SYN8": 1995,
+  "chan_OSD0": 1424,
+  "chan_OSD1": 995,
+  "chan_EXH": 879,
+  "chan_SYN8": 2000
+ }
+}
